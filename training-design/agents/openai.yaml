@@ -1,0 +1,4 @@
+interface:
+  display_name: "培训设计顾问"
+  short_description: "从真实培训需求出发，优化教学骨架并生成可执行方案与最小材料包"
+  default_prompt: "用 $training-design 帮我把一个培训想法设计成可实施的方案。"
