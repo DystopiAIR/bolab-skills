@@ -1,0 +1,14 @@
+{
+  "brand_name": "伯乐实验室",
+  "creator_name": "艾尔",
+  "link_label": "了解伯乐实验室",
+  "landing_url": null,
+  "colors": {
+    "blue": "#3A8ECD",
+    "yellow": "#FEE351",
+    "white": "#FFFFFF",
+    "deep_blue": "#245B85",
+    "text": "#263746",
+    "divider": "#DCE6EE"
+  }
+}
